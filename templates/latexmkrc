@@ -1,0 +1,13 @@
+# Response letter: response.cls + biblatex (biber) + fontspec (XeTeX)
+# Run:  latexmk        (build)
+#       latexmk -c     (clean aux)
+#       latexmk -C     (clean all incl. pdf)
+
+$pdf_mode       = 5;   # 5 = xelatex
+$xelatex        = 'xelatex -interaction=nonstopmode -halt-on-error -synctex=1 -file-line-error %O %S';
+$biber          = 'biber --validate-datamodel %O %S';
+$bibtex_use     = 2;   # latexmk auto-detects biber from .bcf
+$max_repeat     = 5;
+
+# Main file
+@default_files = ('main.tex');

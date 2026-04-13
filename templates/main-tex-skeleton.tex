@@ -1,0 +1,51 @@
+%% Response letter skeleton — fill %%TITLE%%, %%PAPERID%%, %%R2E_BODY%%, %%R2R_BODIES%%.
+\documentclass{response}
+
+\addbibresource{ref.bib}
+
+\renewcommand{\papertitle}{%%TITLE%%}
+\renewcommand{\paperid}{%%PAPERID%%}
+
+\begin{document}
+\title{Response to the Decision Letter}
+\author{}
+\date{}
+\maketitle
+
+\pagenumbering{roman}
+
+\begin{description}
+    \item[Title] \large \papertitle
+    \item[Paper ID] \large \paperid
+\end{description}
+
+\begin{R2ER}
+The authors are very grateful to the editor and the reviewers for thoroughly evaluating the manuscript and providing the detailed and insightful comments and suggestions, which help us improve this manuscript. All the comments and concerns have been carefully addressed in the revised manuscript and in the following responses. All the modifications in the revised manuscript have been highlighted with \hl{red shade}.
+
+In what follows, the authors detail the revisions made in response to the reviewers' suggestions and concerns. For convenience, the comments and suggestions of the editor and the reviewers are presented in blue frame, whereas the response and statements of revision are in regular font and start after the word of ``Response''. The modifications in the manuscript are presented in red frame.
+\end{R2ER}
+
+\tableofcontents
+
+\newpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+%% ================================================================
+%% Editor
+%% ================================================================
+\begin{R2E}[Response to the editor's comments]
+
+%%R2E_BODY%%
+
+\end{R2E}
+\clearpage
+
+%% ================================================================
+%% Reviewers
+%% ================================================================
+%%R2R_BODIES%%
+
+\clearpage
+\printbibliography
+\end{document}

@@ -1,0 +1,43 @@
+{
+  // latexmk picks the toolchain from .latexmkrc in this folder
+  // (xelatex + biber for the response letter).
+  "latex-workshop.latex.recipe.default": "first",
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "latexmk (auto: via .latexmkrc)",
+      "tools": ["latexmk"]
+    }
+  ],
+  "latex-workshop.latex.tools": [
+    {
+      "name": "latexmk",
+      "command": "latexmk",
+      "args": [
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "%DOC%"
+      ],
+      "env": {}
+    }
+  ],
+  "latex-workshop.latex.autoBuild.run": "onFileChange",
+  // Do NOT auto-clean after build: latexmk/xelatex rely on .aux / .bbl /
+  // .bcf / .fdb_latexmk for incremental compilation. Deleting them would
+  // force a full rebuild every save. Clean manually with `latexmk -c`
+  // or the "LaTeX Workshop: Clean up auxiliary files" command.
+  "latex-workshop.latex.autoClean.run": "never",
+  "latex-workshop.latex.clean.fileTypes": [
+    "*.aux",
+    "*.bbl",
+    "*.bcf",
+    "*.blg",
+    "*.fdb_latexmk",
+    "*.fls",
+    "*.log",
+    "*.out",
+    "*.run.xml",
+    "*.synctex.gz",
+    "*.toc"
+  ]
+}
